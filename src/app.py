@@ -17,5 +17,5 @@ def index():
 def health():
     return jsonify(status="ok"), 200
 
-if __name__== "__main__": app.run(host="127.0.0.1",
-    port=5000)
+if __name__== "__main__": app.run(host=os.getenv("HOST", "0.0.0.0"),
+    port=int(os.getenv("PORT", "5000")))
