@@ -16,3 +16,11 @@ coverage.xml
 htmlcov/
 .coverage
 coverage.xml
+# kunci SSH dan known_hosts yang dibuat OpenTofu/Ansible
+.secrets/
+# inventory dibuat ulang oleh OpenTofu
+ansible/inventory.ini
+
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
